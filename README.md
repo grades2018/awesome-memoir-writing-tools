@@ -57,6 +57,7 @@ Capturing your own voice or a relative's stories so the exact phrasing survives 
 - [Rev](https://www.rev.com/) - AI and human transcription for interview audio.
 - [Whisper](https://github.com/openai/whisper) - Open-source speech recognition model for transcribing recordings locally.
 - [MacWhisper](https://goodsnooze.gumroad.com/l/macwhisper) - Mac app that runs Whisper on-device, useful for private family recordings.
+- [Transcribe Video: To The Text](https://video2text.ttt.so) - iPhone app that transcribes recorded family interviews and video files, splits the text by speaker with segment times, and exports TXT or DOCX.
 
 ## Memory Gathering, Photos and Family Research
 
