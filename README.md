@@ -86,6 +86,7 @@ Revising a full draft, or reshaping a memoir you have already written.
 - ⭐ [ImagineYourBook](https://www.imagineyourbook.com/#manuscript-rewrite) - Manuscript Rewrite that takes an existing Word, Markdown, text, or HTML draft and restructures, retones, translates, or expands it while leaving the original untouched.
 - ⭐ [ProWritingAid](https://prowritingaid.com/) - Style and manuscript reports for repetition, pacing, and consistency.
 - [Hemingway Editor](https://hemingwayapp.com/) - Readability checker that flags dense sentences and passive voice.
+- [Text Tool Shed Readability Checker](https://texttoolshed.com/readability-checker/) - Check the readability of manuscript passages in a browser without uploading the text.
 - [Grammarly](https://www.grammarly.com/) - Grammar, tone, and clarity suggestions.
 - [AutoCrit](https://www.autocrit.com/) - Manuscript critique with analysis of pacing, dialogue, and word choice.
 - [Revise AI](https://www.revise.net/) - AI line editor that shows grammar, clarity, and style suggestions as tracked changes the author accepts or rejects, so a memoir keeps the writer's voice.
