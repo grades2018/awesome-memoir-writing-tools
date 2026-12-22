@@ -76,6 +76,7 @@ Collecting the dated evidence, photos, and records that anchor what you remember
 Choosing a period, question, or relationship and arranging scenes around it.
 
 - [Scrivener](https://www.literatureandlatte.com/scrivener/) - Long-form writing app with binder and corkboard for arranging scenes and research.
+- [Quarry](https://thestoryshack.com/writer/story-planning/) - Use separate outline lanes to compare events from different periods of a life.
 - [Aeon Timeline](https://www.aeontimeline.com/) - Timeline software for lining up life events, people, and ages.
 - [Obsidian](https://obsidian.md/) - Local Markdown notes with links, handy for a private memory archive.
 
